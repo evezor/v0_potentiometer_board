@@ -1,0 +1,105 @@
+{
+ "design": "40ec0fc5df4e7e9cc68ffb13ec2f13c741a777925f469e0ffbaa09b4e2101c2f",
+ "recipe": 2,
+ "kicad": "05:16:10: Error: Directory '/home/kicad/.config/kicad/10.0' couldn't be created (error 13: Permission denied)",
+ "made": "2026-12-18T05:16:10+00:00",
+ "folder": "src",
+ "design_files": 7,
+ "boards": [
+  {
+   "pcb": "cad_files/POTENTIOMETER.kicad_pcb",
+   "name": "",
+   "missing_models": [
+    "${EVEZOR}/oled_shield.step",
+    "${EVEZOR}/M3 STANDOFF_lcd.step",
+    "${EVEZOR}/HRO_TYPE-C-31-M-12.step",
+    "${EVEZOR}/STM32_stamp(1).step",
+    "${EVEZOR}/RJ11 - RJ11.step",
+    "${EVEZOR}/22uH INDUCTOR.step",
+    "${EVEZOR}/Green Tactile Switch - Green Tactile Switch.step",
+    "${KISYS3DMOD}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.wrl"
+   ],
+   "outputs": {
+    "schematic.pdf": {
+     "seconds": 0.6,
+     "ok": true,
+     "bytes": 124232
+    },
+    "bom.csv": {
+     "seconds": 0.5,
+     "ok": true,
+     "bytes": 46,
+     "lines": 0,
+     "with_lcsc": 0
+    },
+    "top.png": {
+     "seconds": 2.3,
+     "ok": true,
+     "bytes": 165794
+    },
+    "bottom.png": {
+     "seconds": 2.2,
+     "ok": true,
+     "bytes": 144779
+    },
+    "angle.png": {
+     "seconds": 6.7,
+     "ok": true,
+     "bytes": 346023
+    },
+    "fab.zip": {
+     "ok": true,
+     "seconds": 1.7,
+     "files": 11,
+     "bytes": 248697
+    },
+    "positions.csv": {
+     "seconds": 0.8,
+     "ok": true,
+     "bytes": 4443
+    },
+    "board.step": {
+     "seconds": 3.5,
+     "ok": true,
+     "bytes": 1545889
+    },
+    "ibom.html": {
+     "seconds": 1.7,
+     "ok": true,
+     "bytes": 524082
+    },
+    "drc.json": {
+     "seconds": 2.8,
+     "ok": true,
+     "bytes": 120827
+    }
+   },
+   "drc": {
+    "errors": 48,
+    "library": 0,
+    "warnings": 137,
+    "unconnected": 0
+   },
+   "seconds": 23.4
+  }
+ ],
+ "models": {
+  "kicad_lib": 43,
+  "missing": 12
+ },
+ "seconds": 24.5,
+ "missing_models": [
+  "${EVEZOR}/oled_shield.step",
+  "${EVEZOR}/M3 STANDOFF_lcd.step",
+  "${EVEZOR}/HRO_TYPE-C-31-M-12.step",
+  "${EVEZOR}/STM32_stamp(1).step",
+  "${EVEZOR}/RJ11 - RJ11.step",
+  "${EVEZOR}/22uH INDUCTOR.step",
+  "${EVEZOR}/Green Tactile Switch - Green Tactile Switch.step",
+  "${KISYS3DMOD}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.wrl"
+ ],
+ "failed": [],
+ "problems": [
+  "8 3D models not found: the renders and board.step are without them"
+ ]
+}
